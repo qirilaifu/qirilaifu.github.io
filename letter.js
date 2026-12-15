@@ -495,7 +495,7 @@ precision mediump float;in float a;out vec4 o;uniform vec3 uSunC;void main(){flo
     order: [3, 2, 1, 4, 6, 5],
     intro: { gua: "坤", say: "Alice，天還沒亮。", sub: "先排成坤卦。哪一根亮，就轉哪一根，一路都是吉卦。", cta: "轉第三爻", text: ["元亨", "安貞吉"] },
     steps: [
-      { gua: "謙", say: "第一道光，是單身的我。", sub: "那年剛到您底下做事。", cta: "轉第二爻", text: ["天道下濟", "而光明"] },
+      { gua: "謙", say: "第一道光，是單身的我。", sub: "2012年，剛到您底下做事。", cta: "轉第二爻", text: ["天道下濟", "而光明"] },
       { gua: "升", say: "第二道光，是我太太。", sub: "結婚那天，您來了。", cta: "轉初爻", text: ["元亨", "用見大人"] },
       { gua: "泰", say: "第三道光，是老大。", sub: "還抱在手上，就帶去給您看。", cta: "轉第四爻", text: ["小往大來", "吉，亨"] },
       { gua: "大壯", say: "第四道光，是老二。", sub: "也帶去給您看了。", cta: "轉上爻", text: ["正大而天地", "之情可見矣"] },
